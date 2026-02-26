@@ -2,7 +2,9 @@
 
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
-lib.ssMetadata = [];
+lib.ssMetadata = [
+		{name:"320x50_atlas_1", frames: [[0,510,640,100],[0,612,640,100],[642,510,320,50],[0,0,1280,100],[0,102,1280,100],[0,204,1280,100],[0,306,1280,100],[0,408,1280,100]]}
+];
 
 
 (lib.AnMovieClip = function(){
@@ -26,51 +28,59 @@ lib.ssMetadata = [];
 
 
 (lib._320x50button2 = function() {
-	this.initialize(img._320x50button2);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,640,100);
+	this.initialize(ss["320x50_atlas_1"]);
+	this.gotoAndStop(0);
+}).prototype = p = new cjs.Sprite();
+
 
 
 (lib._320x50button = function() {
-	this.initialize(img._320x50button);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,640,100);
+	this.initialize(ss["320x50_atlas_1"]);
+	this.gotoAndStop(1);
+}).prototype = p = new cjs.Sprite();
+
 
 
 (lib._320x50_1 = function() {
-	this.initialize(img._320x50_1);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,320,50);
+	this.initialize(ss["320x50_atlas_1"]);
+	this.gotoAndStop(2);
+}).prototype = p = new cjs.Sprite();
+
 
 
 (lib.PellaWIndowsSNEEdits_0000s_0007_PellaWILogocopy = function() {
-	this.initialize(img.PellaWIndowsSNEEdits_0000s_0007_PellaWILogocopy);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,100);
+	this.initialize(ss["320x50_atlas_1"]);
+	this.gotoAndStop(3);
+}).prototype = p = new cjs.Sprite();
+
 
 
 (lib.PellaWIndowsSNEEdits_0000s_0008_Layer2 = function() {
-	this.initialize(img.PellaWIndowsSNEEdits_0000s_0008_Layer2);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,100);
+	this.initialize(ss["320x50_atlas_1"]);
+	this.gotoAndStop(4);
+}).prototype = p = new cjs.Sprite();
+
 
 
 (lib.PellaWIndowsSNEEdits_0000s_0011_Replacementby = function() {
-	this.initialize(img.PellaWIndowsSNEEdits_0000s_0011_Replacementby);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,100);
+	this.initialize(ss["320x50_atlas_1"]);
+	this.gotoAndStop(5);
+}).prototype = p = new cjs.Sprite();
+
 
 
 (lib.PellaWIndowsSNEEdits_0006s_0009_0InterestForUpto72Months = function() {
-	this.initialize(img.PellaWIndowsSNEEdits_0006s_0009_0InterestForUpto72Months);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,100);
+	this.initialize(ss["320x50_atlas_1"]);
+	this.gotoAndStop(6);
+}).prototype = p = new cjs.Sprite();
+
 
 
 (lib.PellaWIndowsSNE_0000s_0010_Rectangle18 = function() {
-	this.initialize(img.PellaWIndowsSNE_0000s_0010_Rectangle18);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,100);// helper functions:
+	this.initialize(ss["320x50_atlas_1"]);
+	this.gotoAndStop(7);
+}).prototype = p = new cjs.Sprite();
+// helper functions:
 
 function mc_symbol_clone() {
 	var clone = this._cloneProps(new this.constructor(this.mode, this.startPosition, this.loop, this.reversed));
@@ -325,14 +335,7 @@ lib.properties = {
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/_320x50button2.png", id:"_320x50button2"},
-		{src:"images/_320x50button.png", id:"_320x50button"},
-		{src:"images/_320x50_1.png", id:"_320x50_1"},
-		{src:"images/PellaWIndowsSNEEdits_0000s_0007_PellaWILogocopy.png", id:"PellaWIndowsSNEEdits_0000s_0007_PellaWILogocopy"},
-		{src:"images/PellaWIndowsSNEEdits_0000s_0008_Layer2.png", id:"PellaWIndowsSNEEdits_0000s_0008_Layer2"},
-		{src:"images/PellaWIndowsSNEEdits_0000s_0011_Replacementby.png", id:"PellaWIndowsSNEEdits_0000s_0011_Replacementby"},
-		{src:"images/PellaWIndowsSNEEdits_0006s_0009_0InterestForUpto72Months.png", id:"PellaWIndowsSNEEdits_0006s_0009_0InterestForUpto72Months"},
-		{src:"images/PellaWIndowsSNE_0000s_0010_Rectangle18.png", id:"PellaWIndowsSNE_0000s_0010_Rectangle18"}
+		{src:"images/320x50_atlas_1.png", id:"320x50_atlas_1"}
 	],
 	preloads: []
 };
